@@ -5,6 +5,12 @@
 **Subject:** Object Oriented Programming with Java (VTU, 3rd Sem)
 **Technologies:** Java, MySQL, JDBC
 
+## Live Demo
+
+- **Primary:** https://aitmonlineexam.netlify.app
+- **Backup:** https://inosuke2347e-glitch.github.io/online-examination-system/
+
+
 ## What the system does (100% of the synopsis)
 
 - **Admin:** login, add/view students, add/view subjects, add/view/search/delete
